@@ -1,0 +1,11 @@
+BASES DE PALAVRAS - JOGO DA FORCA
+
+Cada arquivo .txt contem uma palavra ou expressao por linha, em UTF-8.
+As listas sao curadas para uso em jogos; nao sao listas completas de todos os itens existentes.
+A categoria "paises" reune nomes usuais em portugues. A lista da ONU tem 193 Estados-membros;
+esta base tambem inclui alguns nomes frequentemente usados em jogos, como Taiwan e Vaticano.
+Algumas entradas possuem espacos, hifen ou acentos. O jogo deve aceitar tentativas de letras
+e, se quiser suportar palavras compostas, pode ignorar espacos e sinais de pontuacao na comparacao.
+
+Uso em C#:
+string[] palavras = File.ReadAllLines(caminho, Encoding.UTF8);

@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <AssemblyName>Central_Jogos</AssemblyName>
+    <RootNamespace>Central_Jogos</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Features>$(Features);runtime-async=on</Features>
+    <ApplicationId>com.dvdapp.centraljogos</ApplicationId>
+    <ApplicationTitle>Central de Jogos</ApplicationTitle>
+    <ApplicationDisplayVersion>1.1.0</ApplicationDisplayVersion>
+    <ApplicationVersion>1</ApplicationVersion>
+    <RuntimeIdentifiers>android-arm64</RuntimeIdentifiers>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="11.0.1" />
+    <MauiIcon Include="Resources/Apk/icon.png" />
+    <PackageReference Include="MonoGame.Framework.DesktopGL" Version="3.8.6.1" />
+    <PackageReference Include="MonoGame.Framework.Android" Version="3.8.6.1" />
+    <Reference Include="Utilidades">
+      <HintPath>/storage/emulated/0/CSharpShell/Projects/Agilidade.Console/Agilidade.Console/bin/Debug/Utilidades.dll</HintPath>
+    </Reference>
+    <Compile Remove="Interface/Cores.cs" />
+    <Compile Remove="Interface/Transicoes.cs" />
+  </ItemGroup>
+</Project>

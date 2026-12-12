@@ -1,0 +1,47 @@
+Futebol
+Basquete
+Volei
+Tenis
+Tenis de mesa
+Natacao
+Atletismo
+Ginastica artistica
+Ginastica ritmica
+Handebol
+Rugbi
+Beisebol
+Softbol
+Criquete
+Golfe
+Hoquei
+Badminton
+Ciclismo
+Mountain bike
+Skate
+Surfe
+Escalada
+Boxe
+Judo
+Carate
+Taekwondo
+Esgrima
+Luta olimpica
+Arco e flecha
+Hipismo
+Remo
+Canoagem
+Vela
+Triatlo
+Maratona
+Patinacao
+Snowboard
+Esqui
+Biatlo
+Levantamento de peso
+Formula 1
+Motociclismo
+Automobilismo
+Xadrez
+Damas
+Sinuca
+Boliche

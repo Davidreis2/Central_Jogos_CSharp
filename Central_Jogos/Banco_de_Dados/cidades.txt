@@ -1,0 +1,96 @@
+Toquio
+Quioto
+Osaka
+Seul
+Busan
+Pequim
+Xangai
+Hong Kong
+Bangkok
+Singapura
+Hanoi
+Ho Chi Minh
+Jacarta
+Manila
+Mumbai
+Nova Delhi
+Jaipur
+Dubai
+Abu Dhabi
+Riad
+Istambul
+Ancara
+Jerusalem
+Tel Aviv
+Cairo
+Marrakech
+Cidade do Cabo
+Nairobi
+Lagos
+Dacar
+Paris
+Londres
+Roma
+Veneza
+Florenca
+Milao
+Madri
+Barcelona
+Lisboa
+Porto
+Amsterda
+Bruxelas
+Berlim
+Munique
+Praga
+Viena
+Budapeste
+Atenas
+Zurique
+Genebra
+Reykjavik
+Oslo
+Estocolmo
+Copenhague
+Helsinque
+Varsovia
+Cracovia
+Moscou
+Sao Petersburgo
+Nova York
+Los Angeles
+Chicago
+Miami
+Orlando
+Las Vegas
+Sao Francisco
+Washington
+Toronto
+Vancouver
+Montreal
+Cidade do Mexico
+Cancun
+Havana
+Santo Domingo
+Kingston
+Bogota
+Medellin
+Lima
+Cusco
+Santiago
+Buenos Aires
+Montevideu
+Rio de Janeiro
+Sao Paulo
+Salvador
+Brasilia
+Recife
+Fortaleza
+Manaus
+Florianopolis
+Curitiba
+Porto Alegre
+Sydney
+Melbourne
+Auckland
+Wellington
